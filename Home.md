@@ -69,7 +69,7 @@ The Multi Converter Tool works on all modern browsers including:
 ## 🤝 Community & Support
 
 ### Contribute
-We welcome contributions! Check out our [Contributing Guide](Contributing) to get started.
+We welcome contributions!
 
 ### Stay Updated
 - ⭐ Star the repository to show your support
@@ -78,7 +78,7 @@ We welcome contributions! Check out our [Contributing Guide](Contributing) to ge
 
 ## 🎉 Recent Updates
 
-The tool is actively maintained with regular updates including new features, bug fixes, and performance improvements. Check the [Releases](https://github.com/nit-tha/ConvertorApp/releases) page for the latest changes.
+The tool is actively maintained with regular updates including new features, bug fixes, and performance improvements.
 
 ## 💡 Pro Tips
 
