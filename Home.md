@@ -80,12 +80,6 @@ We welcome contributions!
 
 The tool is actively maintained with regular updates including new features, bug fixes, and performance improvements.
 
-## 💡 Pro Tips
-
-- **Bookmark the live app** for quick access during development
-- **Use keyboard shortcuts** where available for faster workflow
-- **Right-click copy** feature works across most tools for convenience
-- **Real-time updates** - most conversions happen as you type
 
 ---
 
