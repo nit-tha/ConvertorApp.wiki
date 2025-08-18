@@ -22,11 +22,6 @@ This wiki is organized into the following sections:
 - **Web & API Utilities** - JSON, URL, and web-related tools
 - **Miscellaneous Tools** - Additional utility functions
 
-### Development
-- **[Contributing](Contributing)** - How to contribute to the project
-- **[Development Setup](Development-Setup)** - Local development environment
-- **[Deployment](Deployment)** - GitHub Pages deployment guide
-
 ## 🚀 Key Features Overview
 
 ### 🕒 Time & Date Tools
@@ -72,10 +67,6 @@ The Multi Converter Tool works on all modern browsers including:
 - Edge 79+
 
 ## 🤝 Community & Support
-
-### Get Help
-- **Issues**: Report bugs or request features on [GitHub Issues](https://github.com/nit-tha/ConvertorApp/issues)
-- **Discussions**: Join conversations in [GitHub Discussions](https://github.com/nit-tha/ConvertorApp/discussions)
 
 ### Contribute
 We welcome contributions! Check out our [Contributing Guide](Contributing) to get started.
