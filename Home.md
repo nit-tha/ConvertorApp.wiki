@@ -15,12 +15,12 @@ The Multi Converter Tool is designed to be your go-to resource for quick convers
 This wiki is organized into the following sections:
 
 ### Feature Categories
-- **[Epoch & Time Tools](Epoch-Time-Tools)** - Time conversion and manipulation utilities
-- **[Text Formatting Tools](Text-Formatting-Tools)** - String manipulation and formatting options
-- **[Color Utilities](Color-Utilities)** - Color conversion and preview tools
-- **[Encoding & Decoding](Encoding-Decoding)** - Various encoding/decoding formats
-- **[Web & API Utilities](Web-API-Utilities)** - JSON, URL, and web-related tools
-- **[Miscellaneous Tools](Miscellaneous-Tools)** - Additional utility functions
+- **Epoch & Time Tools** - Time conversion and manipulation utilities
+- **Text Formatting Tools** - String manipulation and formatting options
+- **Color Utilities** - Color conversion and preview tools
+- **Encoding & Decoding** - Various encoding/decoding formats
+- **Web & API Utilities** - JSON, URL, and web-related tools
+- **Miscellaneous Tools** - Additional utility functions
 
 ### Development
 - **[Contributing](Contributing)** - How to contribute to the project
