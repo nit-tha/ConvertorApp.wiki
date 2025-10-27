@@ -29,10 +29,10 @@ The tool is organized into 8 main sections:
 
 
 ### Advanced Features
-- **[[Image Processing Guide]]** - Comprehensive image manipulation
-- **[[CSV/TSV Data Processing]]** - Advanced spreadsheet data handling
-- **[[Date & Time Utilities]]** - Advanced epoch and date conversions
-- **[[Security & Encoding]]** - Encryption and encoding tools
+- **[Image Processing Guide]** - Comprehensive image manipulation
+- **[CSV/TSV Data Processing]** - Advanced spreadsheet data handling
+- **[Date & Time Utilities]** - Advanced epoch and date conversions
+- **[Security & Encoding]** - Encryption and encoding tools
 
 ## 🎯 Key Features at a Glance
 
