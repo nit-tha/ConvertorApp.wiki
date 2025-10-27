@@ -12,35 +12,45 @@ The Multi Converter Tool is designed to be your go-to resource for quick convers
 
 ## 📖 Documentation Structure
 
-This wiki is organized into the following sections:
+## 🧭 Navigation Overview
 
-### Feature Categories
-- **Epoch & Time Tools** - Time conversion and manipulation utilities
-- **Text Formatting Tools** - String manipulation and formatting options
-- **Color Utilities** - Color conversion and preview tools
-- **Encoding & Decoding** - Various encoding/decoding formats
-- **Web & API Utilities** - JSON, URL, and web-related tools
-- **Miscellaneous Tools** - Additional utility functions
+The tool is organized into 8 main sections:
 
-## 🚀 Key Features Overview
+| Section | Purpose | Key Tools |
+|---------|---------|-----------|
+| **Query Formatter** | Text processing & epoch conversion | Word count, comma manipulation, epoch calculator |
+| **Conversion Suite** | General conversions & utilities | Hex/Binary, Base64, Color picker, Image processor |
+| **Block Conversion** | XML processing | XML to Block XML, JSON to XML |
+| **JSON Conversion** | JSON utilities | Query to JSON, JSON validation, XML to JSON |
+| **Content Comparer** | Text comparison | Side-by-side diff analysis |
+| **Code Refiner** | Code formatting | Multi-language beautifier & minifier |
+| **Case Master** | Test case management | Test case builder, Excel export |
+| **Geo Sight** | Geographic tools | Location geocoding, GeoJSON converter |
 
-### 🕒 Time & Date Tools
-Convert epoch timestamps, handle timezone differences, calculate time differences, and work with various date formats seamlessly.
 
-### ✍️ Text Processing
-Transform text with case conversions, add/remove formatting, count characters, reverse strings, and handle regex escaping.
+### Advanced Features
+- **[[Image Processing Guide]]** - Comprehensive image manipulation
+- **[[CSV/TSV Data Processing]]** - Advanced spreadsheet data handling
+- **[[Date & Time Utilities]]** - Advanced epoch and date conversions
+- **[[Security & Encoding]]** - Encryption and encoding tools
 
-### 🎨 Visual Tools
-Convert between color formats (HEX, RGB, HSL), preview colors visually, and find nearest color names.
+## 🎯 Key Features at a Glance
 
-### 🔐 Security & Encoding
-Encode/decode Base64, work with JWT tokens, convert between number systems, and generate secure passwords.
+| Tool Category | Primary Functions | Best For |
+|---------------|-------------------|----------|
+| **Time & Date** | Epoch conversion, date generation, timezone handling | Timestamp processing, test data creation |
+| **Text Processing** | Case conversion, character analysis, duplicate detection | Data cleaning, format standardization |
+| **Visual & Media** | Image compression, color conversion, format transformation | Asset optimization, design workflows |
+| **Security & Encoding** | Base64, JWT, password generation, API keys | Security testing, authentication workflows |
+| **Geographic** | Address geocoding, coordinate conversion, GeoJSON export | Location data processing, mapping applications |
 
-### 🌐 Web Development
-Format JSON, validate syntax, convert between query strings and JSON objects, encode/decode URLs, and process XML.
+## 🔄 Recent Updates
 
-### 🧰 Utility Functions
-Compare text differences, resize images, remove duplicates, generate API keys, and create test cases.
+### Version 2.1.85 Highlights
+- **🖼️ New Image Processor**: Complete image manipulation suite
+- **📊 Enhanced CSV/TSV Processing**: Advanced data table operations
+- **🔍 Improved Duplicate Analysis**: Smart detection with export capabilities
+- **🕒 Advanced Date Tools**: Bulk processing with custom intervals
 
 ## 🎯 Who Is This For?
 
@@ -61,10 +71,10 @@ This tool is perfect for:
 ## 📱 Browser Compatibility
 
 The Multi Converter Tool works on all modern browsers including:
-- Chrome 70+
-- Firefox 65+
-- Safari 12+
-- Edge 79+
+- **Chrome 80+** (Best performance)
+- **Firefox 75+** (Fully supported)
+- **Safari 13+** (Good compatibility)
+- **Edge 80+** (Chromium-based)
 
 ## 🤝 Community & Support
 
@@ -87,4 +97,4 @@ The tool is actively maintained with regular updates including new features, bug
 
 **License:** Open Source
 
-*Last updated: August 2025*
+*Last updated: October 2025*
