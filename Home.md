@@ -1,16 +1,12 @@
 # Welcome to the Multi Converter Tool Wiki 🔧
 
-Welcome to the comprehensive documentation for the Multi Converter Tool - a lightweight, web-based utility that provides developers with essential conversion and formatting tools all in one place.
+Documentation for the Multi Converter Tool - a browser-based collection of conversion, formatting, and developer utility tools. Just open it in your browser, nothing to install.
 
 ## 🌐 Quick Start
 
 **Live Application:** [https://nit-tha.github.io/ConvertorApp/](https://nit-tha.github.io/ConvertorApp/)
 
 **Repository:** [https://github.com/nit-tha/ConvertorApp](https://github.com/nit-tha/ConvertorApp)
-
-The Multi Converter Tool is designed to be your go-to resource for quick conversions, formatting tasks, and developer utilities without the need for complex installations or external dependencies.
-
-## 📖 Documentation Structure
 
 ## 🧭 Navigation Overview
 
@@ -26,12 +22,6 @@ The tool is organized into 8 main sections:
 | **Code Formatter** | Code formatting | Multi-language beautifier & minifier with auto-detect |
 | **Testcase Builder** | Test case management | Text-to-pipe format, Excel test case template export |
 | **Geo Sight** | Geographic tools | Address-to-coordinates lookup, map visualization, GeoJSON converter |
-
-### Advanced Features
-- **[Image Processing Guide]** - Comprehensive image manipulation
-- **[CSV/TSV Data Processing]** - Advanced spreadsheet data handling
-- **[Date & Time Utilities]** - Advanced epoch and date conversions
-- **[Security & Encoding]** - Encryption and encoding tools
 
 ## 🎯 Key Features at a Glance
 
@@ -58,7 +48,7 @@ The tool is organized into 8 main sections:
 
 ## 🎯 Who Is This For?
 
-This tool is perfect for:
+Common users include:
 - **Web Developers** working with APIs, timestamps, and data formatting
 - **Software Engineers** needing quick conversions during development
 - **QA Engineers** creating test data and comparing outputs
@@ -68,9 +58,9 @@ This tool is perfect for:
 ## 🔧 Technology Stack
 
 - **Frontend**: Pure HTML5, CSS3, and JavaScript (ES6+) - no frameworks, no build step
-- **Codebase**: Modular by design - styles split under `css/`, logic split under `js/src/` (readable) with a mirrored obfuscated `js/dist/` build for production
+- **Codebase**: Modular by design - styles under `css/`, logic split under `js/dist/` obfuscated.
 - **Icons**: Font Awesome for consistent iconography
-- **Hosting**: GitHub Pages for reliable, free hosting
+- **Hosting**: GitHub Pages (free static hosting)
 - **Architecture**: Client-side only - no custom backend server
 
 ## 🔒 Privacy & Security
@@ -83,22 +73,14 @@ See the [README](https://github.com/nit-tha/ConvertorApp#-privacy--security) for
 
 ## 📱 Browser Compatibility
 
-The Multi Converter Tool works on all modern browsers including:
-- **Chrome 80+** (Best performance)
-- **Firefox 75+** (Fully supported)
-- **Safari 13+** (Good compatibility)
-- **Edge 80+** (Chromium-based)
+Built with standard HTML5, CSS3, and ES6+ JavaScript - works in any current version of Chrome, Firefox, Safari, or Edge. Video processing depends on the browser's supported codecs/formats, so output options may vary by browser.
 
 ## 🤝 Community & Support
 
 ### Stay Updated
 - ⭐ Star the repository to show your support
 - 👀 Watch for updates and new features
-- 🍴 Fork to create your own version
-
-## 🎉 Recent Updates
-
-The tool is actively maintained with regular updates including new features, bug fixes, and performance improvements.
+- The tool is actively maintained with regular updates including new features, bug fixes, and performance improvements
 
 ---
 
