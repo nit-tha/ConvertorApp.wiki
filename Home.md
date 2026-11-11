@@ -36,12 +36,13 @@ The tool is organized into 8 main sections:
 
 ## 🔄 Recent Updates
 
-### Version 2.1.94 Highlights
-- **🧮 New Finance Lab**: Bank & investment calculator suite (Compound/Simple Interest, FD, RD, EMI, SIP, PPF, NSC, KVP, SSY, CAGR, and more), replacing the old Case converter button
-- **🔢 New Binary Lab**: Number-base & bitwise toolkit (multi-base conversion, custom base, text⇄binary, bitwise ops, two's complement, IEEE-754, IPv4/CIDR), replacing the old Binary converter button
-- **🔧 Refinements**: Small fixes across Web Lab, Query Formatter, and PassCraft
+### Version 2.1.95 Highlights
+- **📱 Mobile Layout**: On phones the epoch row and tool tabs stay pinned, tap the epoch to copy it, 🌍 toggles the timezones, and tools need far less scrolling. The desktop layout is unchanged
+- **📲 Install as App**: Add it to your home screen (Android: Chrome menu → Install app; iPhone: Safari Share → Add to Home Screen). Opens full-screen and works offline after the first visit
+- **🎨 New Look**: New app icon and link-preview artwork
 
 ### Also Recently Added
+- **🧮 Finance Lab** and **🔢 Binary Lab**: Bank & investment calculators and a number-base & bitwise toolkit (v2.1.94)
 - **🌐 Web Lab**: Mini HTML/CSS/JS playground with live preview, plus a standalone Range Counter tool (v2.1.93)
 - **🎬 Video Processing**: In-browser video compression, trim, and resolution presets inside the Processor tab (v2.1.92)
 - **📊 Excel Flow**: Bulk text/row transformation utility for spreadsheet-style data wrangling (v2.1.92)
@@ -62,6 +63,7 @@ Common users include:
 - **Icons**: Font Awesome for consistent iconography
 - **Hosting**: GitHub Pages (free static hosting)
 - **Architecture**: Client-side only - no custom backend server
+- **Installable (PWA)**: Web app manifest + service worker for home-screen install and offline use
 
 ## 🔒 Privacy & Security
 
@@ -73,7 +75,7 @@ See the [README](https://github.com/nit-tha/ConvertorApp#-privacy--security) for
 
 ## 📱 Browser Compatibility
 
-Built with standard HTML5, CSS3, and ES6+ JavaScript - works in any current version of Chrome, Firefox, Safari, or Edge. Video processing depends on the browser's supported codecs/formats, so output options may vary by browser.
+Built with standard HTML5, CSS3, and ES6+ JavaScript - works in any current version of Chrome, Firefox, Safari, or Edge. Video processing depends on the browser's supported codecs/formats, so output options may vary by browser. On phones it switches to a touch-friendly layout and can be installed to the home screen.
 
 ## 🤝 Community & Support
 
@@ -88,4 +90,4 @@ Built with standard HTML5, CSS3, and ES6+ JavaScript - works in any current vers
 
 **License:** Free to use, not free to reuse - this tool is free to use in your browser, but the source is for reference only, not for copying into other projects. See [LICENSE](https://github.com/nit-tha/ConvertorApp/blob/main/LICENSE) for full terms. © 2026 Nitin Thakur. All rights reserved.
 
-*Last updated: September 2026*
+*Last updated: November 2026*
